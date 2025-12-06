@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="المعلم عبد العليم أحمد قطب - تعليم اللغة العربية">
+    <meta property="og:description" content="صفحة تعليمية احترافية للمرحلة الابتدائية - بناء أساس قوي في اللغة العربية">
+    <meta property="og:type" content="website">
+    <title>المعلم عبد العليم أحمد قطب - تعليم اللغة العربية</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f0f9ff 0%, #f0fdf4 100%);
+            min-height: 100vh;
+            line-height: 1.6;
+            color: #1e293b;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 24px 0;
+        }
+        
+        .header-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        @media (min-width: 768px) {
+            .header-content {
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: center;
+            }
+        }
+        
+        .header-text h1 {
+            font-size: 28px;
+            font-weight: bold;
+            color: #1e40af;
+            margin-bottom: 8px;
+        }
+        
+        .header-text p {
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+        
+        .teacher-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: #1e40af;
+        }
+        
+        .teacher-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #16a34a;
+        }
+        
+        .teacher-slogan {
+            color: #2563eb;
+        }
+        
+        .header-contact {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        
+        .teacher-avatar {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #3b82f6 0%, #10b981 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        .phone-btn {
+            background: #facc15;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: background-color 0.3s;
+        }
+        
+        .phone-btn:hover {
+            background: #eab308;
+        }
+        
+        /* Navigation */
+        nav {
+            background: #1e3a8a;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            overflow-x: auto;
+        }
+        
+        .nav-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 0;
+            flex-wrap: nowrap;
+        }
+        
+        .nav-tab {
+            background: none;
+            border: none;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            white-space: nowrap;
+            transition: all 0.3s;
+        }
+        
+        .nav-tab:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .nav-tab.active {
+            background: #facc15;
+            color: #1e3a8a;
+            font-weight: bold;
+        }
+        
+        /* Sections */
+        .section {
+            display: none;
+            padding: 40px 0;
+        }
+        
+        .section.active {
+            display: block;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            color: #1e40af;
+            margin-bottom: 32px;
+        }
+        
+        /* Home Section */
+        .home-content {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            padding: 32px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .home-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+            align-items: center;
+        }
+        
+        @media (min-width: 768px) {
+            .home-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        .home-image img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .home-text {
+            text-align: right;
+        }
+        
+        .home-text p {
+            font-size: 18px;
+            margin-bottom: 16px;
+            line-height: 1.7;
+        }
+        
+        .slogan {
+            color: #16a34a;
+            font-weight: 600;
+            font-size: 18px;
+            margin: 24px 0;
+        }
+        
+        .alert-box {
+            background: #fef9c3;
+            border-right: 4px solid #facc15;
+            padding: 16px;
+            border-radius: 0 8px 8px 0;
+            margin-top: 24px;
+        }
+        
+        /* About Section */
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            padding: 32px;
+        }
+        
+        .about-item {
+            display: flex;
+            gap: 24px;
+            margin-bottom: 32px;
+            align-items: flex-start;
+        }
+        
+        .about-icon {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, #3b82f6 0%, #10b981 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        
+        .about-text h3 {
+            font-size: 20px;
+            font-weight: bold;
+            color: #1e40af;
+            margin-bottom: 12px;
+        }
+        
+        .about-text p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #64748b;
+        }
+        
+        /* Content Section */
+        .grades-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .grade-card {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 24px;
+            overflow: hidden;
+        }
+        
+        .grade-header {
+            padding: 24px;
+            background: linear-gradient(to right, #f0f9ff, #f0fdf4);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+        }
+        
+        .grade-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #1e40af;
+        }
+        
+        .grade-chevron {
+            transition: transform 0.3s;
+        }
+        
+        .grade-chevron.rotated {
+            transform: rotate(180deg);
+        }
+        
+        .grade-content {
+            display: none;
+            padding: 24px;
+            border-top: 1px solid #e2e8f0;
+        }
+        
+        .grade-content.active {
+            display: block;
+        }
+        
+        .grade-items {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+        
+        @media (min-width: 768px) {
+            .grade-items {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        .grade-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px;
+            background: #f8fafc;
+            border-radius: 8px;
+        }
+        
+        .item-icon {
+            width: 32px;
+            height: 32px;
+            background: #dbeafe;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #2563eb;
+        }
+        
+        /* Interactive Section */
+        .interactive-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 24px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        @media (min-width: 768px) {
+            .interactive-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        
+        .interactive-card {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 24px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .interactive-card:hover {
+            transform: translateY(-4px);
+        }
+        
+        .card-icon {
+            font-size: 32px;
+            margin-bottom: 16px;
+        }
+        
+        .card-blue { color: #2563eb; }
+        .card-green { color: #16a34a; }
+        .card-yellow { color: #ca8a04; }
+        
+        .interactive-card h3 {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 12px;
+            color: #1e293b;
+        }
+        
+        .interactive-card p {
+            color: #64748b;
+            font-size: 14px;
+        }
+        
+        .follow-up-list {
+            background: #dbeafe;
+            border-right: 4px solid #3b82f6;
+            padding: 24px;
+            border-radius: 0 12px 12px 0;
+            margin-top: 32px;
+            max-width: 600px;
+            margin-left: auto;
+        }
+        
+        .follow-up-list h3 {
+            font-size: 18px;
+            font-weight: bold;
+            color: #1e40af;
+            margin-bottom: 16px;
+        }
+        
+        .follow-up-list ul {
+            list-style: none;
+        }
+        
+        .follow-up-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 12px;
+            color: #1e293b;
+        }
+        
+        .check-icon {
+            color: #16a34a;
+            margin-top: 4px;
+        }
+        
+        /* Membership Section */
+        .membership-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .alert-warning {
+            background: #fef9c3;
+            border-right: 4px solid #facc15;
+            padding: 16px;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 32px;
+            font-weight: 500;
+            color: #92400e;
+        }
+        
+        .membership-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+        }
+        
+        @media (min-width: 768px) {
+            .membership-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        
+        .membership-card {
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 24px;
+        }
+        
+        .membership-card h3 {
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #1e40af;
+        }
+        
+        .conditions-list {
+            list-style: none;
+        }
+        
+        .conditions-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 16px;
+            color: #64748b;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #64748b;
+            font-weight: 500;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+        }
+        
+        .submit-btn {
+            width: 100%;
+            background: linear-gradient(135deg, #2563eb 0%, #16a34a 100%);
+            color: white;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+        
+        .submit-btn:hover {
+            opacity: 0.9;
+        }
+        
+        /* Footer */
+        footer {
+            background: #1e3a8a;
+            color: white;
+            padding: 32px 0;
+            margin-top: 48px;
+        }
+        
+        .footer-content {
+            text-align: center;
+        }
+        
+        .footer-content h3 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        
+        .footer-content p {
+            color: #94a3b8;
+            margin-bottom: 16px;
+        }
+        
+        .footer-contact {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            color: white;
+            text-decoration: none;
+            margin-bottom: 16px;
+        }
+        
+        .footer-contact:hover {
+            color: #facc15;
+        }
+        
+        .copyright {
+            color: #94a3b8;
+            font-size: 14px;
+            margin-top: 16px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="header-text">
+                    <h1 class="teacher-name">عبد العليم أحمد قطب</h1>
+                    <p class="teacher-title">معلم اللغة العربية - المرحلة الابتدائية</p>
+                    <p class="teacher-slogan">نهتم ببناء أساس قوي في اللغة</p>
+                </div>
+                <div class="header-contact">
+                    <div class="teacher-avatar">ع</div>
+                    <a href="tel:01003545123" class="phone-btn">
+                        📞 01003545123
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="nav-tabs">
+                <button class="nav-tab active" data-tab="home">
+                    🏠 الرئيسية
+                </button>
+                <button class="nav-tab" data-tab="about">
+                    👥 من نحن
+                </button>
+                <button class="nav-tab" data-tab="content">
+                    📚 المحتوى التعليمي
+                </button>
+                <button class="nav-tab" data-tab="interactive">
+                    💬 القسم التفاعلي
+                </button>
+                <button class="nav-tab" data-tab="membership">
+                    👑 العضوية
+                </button>
+                <button class="nav-tab" data-tab="parents">
+                    👨‍👩‍👧 نصائح أولياء الأمور
+                </button>
+                <button class="nav-tab" data-tab="contact">
+                    📧 اتصل بنا
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <h2 class="section-title">مرحباً بكم في صفحة المعلم عبد العليم أحمد قطب</h2>
+            <div class="home-content">
+                <div class="home-grid">
+                    <div class="home-image">
+                        <img src="https://placehold.co/400x300/4f46e5/ffffff?text=صورة+المعلم" alt="المعلم عبد العليم أحمد قطب">
+                    </div>
+                    <div class="home-text">
+                        <p>
+                            معلم لغة عربية ومدرب متخصص في المرحلة الابتدائية مع خبرة 10 سنوات في مجال التعليم.
+                        </p>
+                        <p class="slogan">
+                            "نؤمن بأن اللغة العربية هي هويتنا، ونهتم بجعل تعلمها ممتعاً وسهلاً للأطفال"
+                        </p>
+                        <div class="alert-box">
+                            للانضمام إلى الصفحة، يرجى ملء نموذج طلب العضوية. سيتم مراجعة طلبك خلال 24 ساعة.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="section-title">من نحن</h2>
+            <div class="about-content">
+                <div class="about-item">
+                    <div class="about-icon">10+</div>
+                    <div class="about-text">
+                        <h3>الخبرة والاحترافية</h3>
+                        <p>
+                            أنا عبد العليم أحمد قطب، معلم لغة عربية ومدرب متخصص في المرحلة الابتدائية مع خبرة 10 سنوات في مجال التعليم. 
+                            أعمل على تطوير أساليب تعليمية حديثة تجمع بين المتعة والفعالية، مع التركيز على بناء أساس قوي في اللغة العربية لدى الطلاب.
+                        </p>
+                    </div>
+                </div>
+                <div class="about-item">
+                    <div class="about-icon">📚</div>
+                    <div class="about-text">
+                        <h3>فلسفة التعليم</h3>
+                        <p>
+                            نؤمن بأن اللغة العربية هي هويتنا وتراثنا الغني، ونهتم بجعل تعلمها ممتعاً وسهلاً للأطفال. 
+                            نستخدم أساليب تعليمية مبتكرة تعتمد على الفهم وليس الحفظ، مع مراعاة الفروق الفردية بين الطلاب واحتياجاتهم المختلفة.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content Section -->
+        <section id="content" class="section">
+            <h2 class="section-title">المحتوى التعليمي</h2>
+            <div class="grades-container">
+                <!-- First Grade -->
+                <div class="grade-card">
+                    <div class="grade-header" onclick="toggleGrade('first')">
+                        <span class="grade-title">أولى ابتدائي</span>
+                        <span class="grade-chevron" id="chevron-first">▼</span>
+                    </div>
+                    <div class="grade-content" id="content-first">
+                        <div class="grade-items">
+                            <div class="grade-item">
+                                <div class="item-icon">🎥</div>
+                                <span>فيديوهات نطق الحروف العربية مع الحركات</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">📄</div>
+                                <span>أوراق عمل للتدريب على كتابة الحروف</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">❓</div>
+                                <span>اختبارات قصيرة: "اختر الحرف المناسب للصورة"</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">🧠</div>
+                                <span>خريطة للحروف العربية مقسمة حسب أشكالها</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Second Grade -->
+                <div class="grade-card">
+                    <div class="grade-header" onclick="toggleGrade('second')">
+                        <span class="grade-title">ثاني ابتدائي</span>
+                        <span class="grade-chevron" id="chevron-second">▼</span>
+                    </div>
+                    <div class="grade-content" id="content-second">
+                        <div class="grade-items">
+                            <div class="grade-item">
+                                <div class="item-icon">🎥</div>
+                                <span>فيديوهات تكوين الكلمات البسيطة</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">✏️</div>
+                                <span>تدريبات على المدود (أ، و، ي)</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">❓</div>
+                                <span>"صل الكلمة بالصورة المناسبة"</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">🎮</div>
+                                <span>ألعاب تعليمية تفاعلية بسيطة</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Third Grade -->
+                <div class="grade-card">
+                    <div class="grade-header" onclick="toggleGrade('third')">
+                        <span class="grade-title">ثالث ابتدائي</span>
+                        <span class="grade-chevron" id="chevron-third">▼</span>
+                    </div>
+                    <div class="grade-content" id="content-third">
+                        <div class="grade-items">
+                            <div class="grade-item">
+                                <div class="item-icon">📚</div>
+                                <span>دروس في القواعد البسيطة (المفرد والمثنى والجمع)</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">🎥</div>
+                                <span>فيديوهات قراءة قصص قصيرة</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">🧠</div>
+                                <span>خريطة لأقسام الكلام (اسم، فعل، حرف)</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">❓</div>
+                                <span>"ضع الكلمة في الجملة المناسبة"</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fourth Grade -->
+                <div class="grade-card">
+                    <div class="grade-header" onclick="toggleGrade('fourth')">
+                        <span class="grade-title">رابع ابتدائي</span>
+                        <span class="grade-chevron" id="chevron-fourth">▼</span>
+                    </div>
+                    <div class="grade-content" id="content-fourth">
+                        <div class="grade-items">
+                            <div class="grade-item">
+                                <div class="item-icon">📚</div>
+                                <span>دروس الإعراب البسيط</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">🧠</div>
+                                <span>تحليل الجمل إلى مكوناتها</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">🎥</div>
+                                <span>فيديوهات شرح المنصوبات والمرفوعات</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">📄</div>
+                                <span>اختبارات متعددة الخيارات في القواعد</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fifth Grade -->
+                <div class="grade-card">
+                    <div class="grade-header" onclick="toggleGrade('fifth')">
+                        <span class="grade-title">خامس ابتدائي</span>
+                        <span class="grade-chevron" id="chevron-fifth">▼</span>
+                    </div>
+                    <div class="grade-content" id="content-fifth">
+                        <div class="grade-items">
+                            <div class="grade-item">
+                                <div class="item-icon">✏️</div>
+                                <span>تدريبات التعبير الكتابي</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">📚</div>
+                                <span>دروس في أنواع الجمل (اسمية، فعلية)</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">🎥</div>
+                                <span>فيديوهات تحليل النصوص البسيطة</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">✅</div>
+                                <span>"صح أم خطأ" في القواعد</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sixth Grade -->
+                <div class="grade-card">
+                    <div class="grade-header" onclick="toggleGrade('sixth')">
+                        <span class="grade-title">سادس ابتدائي</span>
+                        <span class="grade-chevron" id="chevron-sixth">▼</span>
+                    </div>
+                    <div class="grade-content" id="content-sixth">
+                        <div class="grade-items">
+                            <div class="grade-item">
+                                <div class="item-icon">🎓</div>
+                                <span>إعداد لمرحلة المتوسطة</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">📚</div>
+                                <span>مراجعة شاملة لكل ما سبق</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">📄</div>
+                                <span>اختبارات محاكاة لاختبارات نهاية المرحلة</span>
+                            </div>
+                            <div class="grade-item">
+                                <div class="item-icon">🎥</div>
+                                <span>فيديوهات حلول نماذج الامتحانات</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Section -->
+        <section id="interactive" class="section">
+            <h2 class="section-title">القسم التفاعلي</h2>
+            <div class="interactive-grid">
+                <div class="interactive-card">
+                    <div class="card-icon card-blue">💬</div>
+                    <h3>منتدى الأسئلة</h3>
+                    <p>اطرح أسئلتك وسيتم الرد عليها من قبل المعلم شخصياً خلال 24 ساعة كحد أقصى</p>
+                </div>
+                <div class="interactive-card">
+                    <div class="card-icon card-green">📄</div>
+                    <h3>صندوق الواجبات</h3>
+                    <p>رفع الواجبات وتصحيحها مع إرسال الملاحظات خلال 48 ساعة عبر رسالة خاصة</p>
+                </div>
+                <div class="interactive-card">
+                    <div class="card-icon card-yellow">🏆</div>
+                    <h3>مسابقات أسبوعية</h3>
+                    <p>أسئلة سريعة مع جوائز رمزية وشهادات تقدير للطلاب المتميزين</p>
+                </div>
+            </div>
+            <div class="follow-up-list">
+                <h3>نظام المتابعة</h3>
+                <ul>
+                    <li><span class="check-icon">✓</span> الرد على الاستفسارات خلال 24 ساعة كحد أقصى</li>
+                    <li><span class="check-icon">✓</span> تخصيص وقت يومي للرد على الأسئلة في المنتدى</li>
+                    <li><span class="check-icon">✓</span> إرسال تقارير شهرية لأولياء الأمور عن تقدم أبنائهم</li>
+                    <li><span class="check-icon">✓</span> تصحيح الواجبات وإرسال الملاحظات خلال 48 ساعة</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Membership Section -->
+        <section id="membership" class="section">
+            <h2 class="section-title">نظام العضوية</h2>
+            <div class="membership-container">
+                <div class="alert-warning">
+                    ⚠️ مهم: العضوية ليست تلقائية، سيتم مراجعة طلب انضمامك والرد عليه خلال 24 ساعة
+                </div>
+                <div class="membership-grid">
+                    <div class="membership-card">
+                        <h3>شروط القبول</h3>
+                        <ul class="conditions-list">
+                            <li><span class="check-icon">✓</span> طلاب المرحلة الابتدائية فقط (من أولى إلى سادس ابتدائي)</li>
+                            <li><span class="check-icon">✓</span> ضرورة موافقة ولي الأمر على الانضمام</li>
+                            <li><span class="check-icon">✓</span> الالتزام بآداب التعلم والاحترام في المنتدى</li>
+                            <li><span class="check-icon">✓</span> الالتزام بمواعيد تسليم الواجبات والاختبارات</li>
+                        </ul>
+                    </div>
+                    <div class="membership-card">
+                        <h3>نموذج طلب الانضمام</h3>
+                        <form id="membershipForm">
+                            <div class="form-group">
+                                <label>اسم الطالب</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>الصف الدراسي</label>
+                                <select class="form-control" required>
+                                    <option value="">اختر الصف</option>
+                                    <option value="first">أولى ابتدائي</option>
+                                    <option value="second">ثاني ابتدائي</option>
+                                    <option value="third">ثالث ابتدائي</option>
+                                    <option value="fourth">رابع ابتدائي</option>
+                                    <option value="fifth">خامس ابتدائي</option>
+                                    <option value="sixth">سادس ابتدائي</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>اسم ولي الأمر</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>رقم هاتف ولي الأمر</label>
+                                <input type="tel" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>سبب الرغبة في الانضمام</label>
+                                <textarea class="form-control" rows="3" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">إرسال طلب الانضمام</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Parents Section -->
+        <section id="parents" class="section">
+            <h2 class="section-title">نصائح لأولياء الأمور</h2>
+            <div class="membership-grid">
+                <div class="membership-card">
+                    <h3>نصائح لمساعدة الأبناء</h3>
+                    <ul class="conditions-list">
+                        <li><span class="check-icon">✓</span> خصص وقتاً يومياً لقراءة القصص العربية مع طفلك</li>
+                        <li><span class="check-icon">✓</span> شجع طفلك على كتابة يومياته اليومية باللغة العربية</li>
+                        <li><span class="check-icon">✓</span> استخدم الكلمات العربية في المحادثات اليومية بدلاً من العامية</li>
+                        <li><span class="check-icon">✓</span> كن مثالاً جيداً في استخدام اللغة العربية الفصحى</li>
+                    </ul>
+                </div>
+                <div class="membership-card">
+                    <h3>أنشطة منزلية مقترحة</h3>
+                    <ul class="conditions-list">
+                        <li><span class="check-icon">🎯</span> لعبة "الكلمة المفقودة" في الجمل اليومية</li>
+                        <li><span class="check-icon">🎯</span> مسابقة الحروف مع مكافآت بسيطة</li>
+                        <li><span class="check-icon">🎯</span> رحلة استكشاف الكلمات الجديدة في المطبخ أو الحديقة</li>
+                        <li><span class="check-icon">🎯</span> تمثيل قصص قصيرة باستخدام الدمى أو الألعاب</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="follow-up-list" style="margin-top: 32px;">
+                <h3>كيفية متابعة تقدم الطالب</h3>
+                <p>
+                    نوفر تقارير شهرية شاملة توضح تقدم طفلك الأكاديمي والسلوكي، تشمل:
+                </p>
+                <ul style="margin-top: 12px;">
+                    <li>• مستوى الأداء في الاختبارات والواجبات</li>
+                    <li>• نقاط القوة والضعف في المهارات اللغوية</li>
+                    <li>• توصيات مخصصة لتحسين الأداء</li>
+                    <li>• تقييم المشاركة في الأنشطة التفاعلية</li>
+                </ul>
+                <p style="margin-top: 16px; font-weight: bold;">
+                    هذه التقارير تُرسل مباشرة إلى ولي الأمر عبر رسالة خاصة على المنصة.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="section-title">اتصل بنا</h2>
+            <div class="membership-card" style="max-width: 600px; margin: 0 auto;">
+                <div class="alert-warning">
+                    ملاحظة: هذا النموذج مخصص للاستفسارات العامة فقط. 
+                    للاستفسارات الخاصة بالطلاب المسجلين، يرجى استخدام القسم المخصص داخل المنصة.
+                </div>
+                <form>
+                    <div class="form-group">
+                        <label>الاسم</label>
+                        <input type="text" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label>البريد الإلكتروني</label>
+                        <input type="email" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label>الرسالة</label>
+                        <textarea class="form-control" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">إرسال الرسالة</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <h3>المعلم عبد العليم أحمد قطب</h3>
+                <p>معلم اللغة العربية - المرحلة الابتدائية</p>
+                <a href="tel:01003545123" class="footer-contact">
+                    📞 01003545123
+                </a>
+                <p class="copyright">
+                    © 2025 جميع الحقوق محفوظة. تصميم وتطوير صفحة تعليمية احترافية.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation functionality
+        document.querySelectorAll('.nav-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Remove active class from all tabs
+                document.querySelectorAll('.nav-tab').forEach(t => {
+                    t.classList.remove('active');
+                });
+                // Add active class to clicked tab
+                tab.classList.add('active');
+                
+                // Hide all sections
+                document.querySelectorAll('.section').forEach(section => {
+                    section.classList.remove('active');
+                });
+                
+                // Show corresponding section
+                const tabId = tab.getAttribute('data-tab');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+
+        // Grade toggle functionality
+        function toggleGrade(grade) {
+            const content = document.getElementById('content-' + grade);
+            const chevron = document.getElementById('chevron-' + grade);
+            
+            if (content.style.display === 'block') {
+                content.style.display = 'none';
+                chevron.textContent = '▼';
+            } else {
+                content.style.display = 'block';
+                chevron.textContent = '▲';
+            }
+        }
+
+        // Form submission
+        document.getElementById('membershipForm')?.addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('تم إرسال طلب الانضمام بنجاح! سيتم مراجعته خلال 24 ساعة.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
+
